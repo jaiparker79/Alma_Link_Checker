@@ -60,8 +60,6 @@ function Test-Url {
             # ----- STEP 2: 404, 405, 500 -----
             elseif ($statusCode -eq 404) {
                 return $statusCode
-            } elseif ($statusCode -eq 405) {
-                return $statusCode
             } elseif ($statusCode -eq 500) {
                 return "Server Error $statusCode"
             }
